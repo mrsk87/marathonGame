@@ -4,22 +4,11 @@
   "description": "A marathon game",
   "main": "src/index.js",
   "scripts": {
-    "build": "webpack --config webpack/prod.js ",
-    "start": "webpack-dev-server --config webpack/base.js --open"
+    "build": "vite build",
+    "start": "vite --open"
   },
   "devDependencies": {
-    "@babel/core": "^7.7.2",
-    "@babel/preset-env": "^7.7.1",
-    "babel-loader": "^8.0.6",
-    "clean-webpack-plugin": "^3.0.0",
-    "file-loader": "^4.2.0",
-    "html-webpack-plugin": "^3.2.0",
-    "raw-loader": "^3.1.0",
-    "terser-webpack-plugin": "^2.2.1",
-    "webpack": "^4.41.2",
-    "webpack-cli": "^3.3.10",
-    "webpack-dev-server": "^3.9.0",
-    "webpack-merge": "^4.2.2"
+    "vite": "^8.4.5"
   },
   "dependencies": {
     "phaser": "^3.50.0"
@@ -33,5 +22,6 @@
   "bugs": {
     "url": "https://github.com/mrsk87/marathonGame/issues"
   },
-  "homepage": "https://github.com/mrsk87/marathonGame#readme"
+  "homepage": "https://github.com/mrsk87/marathonGame#readme",
+  "type": "module"
 }
